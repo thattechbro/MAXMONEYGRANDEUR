@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAXMONEY GRANDEUR | Building Talent. Inspiring Creativity. Shaping Culture.</title>
+    
+    <!-- Modern Display & Sans Fonts: Syne, Plus Jakarta Sans, Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome 6 Pro Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-brand-black text-slate-100 font-sans antialiased selection:bg-brand-gold selection:text-black">
+
+    <!-- Ambient Lighting Elements -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="glow-sphere w-[650px] h-[650px] -top-40 -left-40 bg-brand-gold/15"></div>
+        <div class="glow-sphere w-[600px] h-[600px] top-[40%] -right-40 bg-amber-600/10"></div>
+        <div class="glow-sphere w-[500px] h-[500px] -bottom-20 left-1/4 bg-yellow-900/10"></div>
+    </div>
+
+    <!-- Master Header & 10-Item Sticky Navigation -->
+    <header id="mainHeader" class="sticky top-0 z-50 nav-blur border-b border-white/5 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 lg:h-24">
+                
+                <!-- Brand Logo With Shield Crest Icon -->
+                <a href="#home" class="flex items-center gap-3.5 group focus:outline-none">
+                    <!-- Beveled Gold Shield Icon Vector -->
+                    <div class="w-10 h-10 sm:w-11 sm:h-11 shrink-0 rounded-xl bg-gradient-to-br from-brand-gold/20 via-black to-black p-1.5 border border-brand-gold/40 shadow-gold group-hover:scale-105 transition-transform duration-300 flex items-center justify-center">
+                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-[0_2px_8px_rgba(212,175,55,0.4)]" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="shieldGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#FFF5D1" />
+                                    <stop offset="50%" stop-color="#D4AF37" />
+                                    <stop offset="100%" stop-color="#8C6D12" />
+                                </linearGradient>
+                            </defs>
+                            <!-- Beveled Outer Shield Outline -->
+                            <path d="M50 8 L88 24 C88 56 68 84 50 92 C32 84 12 56 12 24 Z" stroke="url(#shieldGold)" stroke-width="6" stroke-linejoin="round"/>
+                            <!-- Interlocking M & G Monogram -->
+                            <path d="M26 62 V36 L50 56 L74 36 V62 M40 47 L50 56 L60 47" stroke="url(#shieldGold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M50 64 C64 64 74 54 74 42" stroke="url(#shieldGold)" stroke-width="4.5" stroke-linecap="round"/>
+                            <path d="M62 52 H74" stroke="url(#shieldGold)" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+
+                    <div class="flex flex-col">
+                        <span class="font-syne font-extrabold text-lg sm:text-2xl tracking-[0.18em] text-white">
+                            MAXMONEY <span class="text-gold-gradient font-black">GRANDEUR</span>
+                        </span>
+                        <span class="text-[8px] sm:text-[9px] tracking-[0.25em] uppercase text-brand-gold/80 font-medium">Record Label & Entertainment</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Primary Nav Bar -->
+                <nav class="hidden xl:flex items-center space-x-5 text-[11px] font-semibold tracking-[0.14em] uppercase">
+                    <a href="#home" class="nav-link text-zinc-300 hover:text-brand-gold transition-colors py-2">Home</a>
+                    <a href="#about" class="nav-link text-zinc-300 hover:text-brand-gold transition-colors py-2">About</a>
+                    <a href="#founder" class="nav-link text-zinc-300 hover:text-brand-gold transition-colors py-2">Founder</a>
+                    <a href="#artists" class="nav-link text-zinc-300 hover:text-brand-gold transition-colors py-2">Artists</a>
+                    <a href="#releases" class="nav-link text-zinc-300 hover:text-brand-gold transition-colors py-2">Music</a>
+                    <a href="#media" class="nav-link text-zinc-300 hover:text-brand-gold transition-colors py-2">Media & Videos</a>
+                    <a href="#merch" class="nav-link text-zinc-300 hover:text-brand-gold transition-colors py-2">Lifestyle & Merch</a>
+                    <a href="#talent" class="nav-link text-zinc-300 hover:text-brand-gold transition-colors py-2">Talent</a>
+                    <a href="#partnerships" class="nav-link text-zinc-300 hover:text-brand-gold transition-colors py-2">Partnerships</a>
+                    <a href="#contracts" class="nav-link text-zinc-300 hover:text-brand-gold transition-colors py-2">Contracts</a>
+                </nav>
+
+                <!-- Header Actions -->
+                <div class="flex items-center gap-4">
+                    <a href="#talent" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-brand-gold via-brand-goldLight to-brand-goldDark text-black text-xs font-bold tracking-widest uppercase hover:shadow-gold transition-all duration-300 hover:-translate-y-0.5">
+                        <i class="fa-solid fa-cloud-arrow-up text-xs"></i> Submit Demo
+                    </a>
+
+                    <button id="mobileMenuBtn" aria-label="Toggle Menu" class="xl:hidden p-2 text-zinc-300 hover:text-brand-gold transition-colors focus:outline-none">
+                        <i class="fa-solid fa-bars-staggered text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Navigation -->
+        <div id="mobileDrawer" class="hidden xl:hidden bg-brand-dark/98 backdrop-blur-2xl border-b border-brand-border px-6 pt-5 pb-8 transition-all">
+            <nav class="flex flex-col space-y-4 text-sm font-semibold tracking-widest uppercase">
+                <a href="#home" class="mobile-item py-1 text-zinc-300 hover:text-brand-gold">1. Home</a>
+                <a href="#about" class="mobile-item py-1 text-zinc-300 hover:text-brand-gold">2. About Maxmoney Grandeur</a>
+                <a href="#founder" class="mobile-item py-1 text-zinc-300 hover:text-brand-gold">3. Founder: Jerry Maya</a>
+                <a href="#artists" class="mobile-item py-1 text-zinc-300 hover:text-brand-gold">4. Artists</a>
+                <a href="#releases" class="mobile-item py-1 text-zinc-300 hover:text-brand-gold">5. Music Releases</a>
+                <a href="#media" class="mobile-item py-1 text-zinc-300 hover:text-brand-gold">6. Media & Videos</a>
+                <a href="#merch" class="mobile-item py-1 text-zinc-300 hover:text-brand-gold">7. Lifestyle & Merch</a>
+                <a href="#talent" class="mobile-item py-1 text-zinc-300 hover:text-brand-gold">8. Talent Submissions</a>
+                <a href="#partnerships" class="mobile-item py-1 text-zinc-300 hover:text-brand-gold">9. Partnerships & Business</a>
+                <a href="#contracts" class="mobile-item py-1 text-zinc-300 hover:text-brand-gold">10. Contracts</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+
+        <!-- 1. HOME (Hero Section) -->
+        <section id="home" class="relative pt-16 pb-24 md:pt-28 md:pb-40 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                    
+                    <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+                        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-brand-card/80 border border-brand-gold/30 text-brand-gold text-xs font-semibold tracking-[0.2em] uppercase">
+                            <span class="w-2 h-2 rounded-full bg-brand-gold animate-ping"></span>
+                            Conceived in 2012 • Established in 2026
+                        </div>
+
+                        <h1 class="text-4xl sm:text-6xl xl:text-7xl font-syne font-extrabold tracking-tight leading-[1.08] text-white">
+                            BUILDING TALENT. <br>
+                            INSPIRING CREATIVITY. <br>
+                            <span class="text-gold-gradient">SHAPING CULTURE.</span>
+                        </h1>
+
+                        <p class="text-zinc-400 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
+                            Maxmoney Grandeur is an emerging Nigerian entertainment and creative lifestyle enterprise bridging African originality with international music, artist development, and culture.
+                        </p>
+
+                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-5 pt-2">
+                            <a href="#releases" class="px-8 py-4 rounded-full bg-brand-gold text-black font-bold text-xs tracking-widest uppercase hover:bg-brand-goldLight transition-all duration-300 shadow-gold hover:-translate-y-0.5 flex items-center gap-3">
+                                <i class="fa-solid fa-play text-sm"></i> Stream Catalog
+                            </a>
+                            <a href="#founder" class="px-8 py-4 rounded-full bg-brand-card border border-brand-border hover:border-brand-gold/60 text-white font-bold text-xs tracking-widest uppercase transition-all duration-300 hover:bg-zinc-900">
+                                Discover Our Origin
+                            </a>
+                        </div>
+
+                        <div class="pt-10 border-t border-white/5 grid grid-cols-3 gap-6 max-w-lg mx-auto lg:mx-0">
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-syne font-bold text-white">2012</p>
+                                <p class="text-[11px] text-zinc-500 uppercase tracking-widest mt-1">Conception</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-syne font-bold text-brand-gold">2026</p>
+                                <p class="text-[11px] text-zinc-500 uppercase tracking-widest mt-1">Formal Launch</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl sm:text-3xl font-syne font-bold text-white">Global</p>
+                                <p class="text-[11px] text-zinc-500 uppercase tracking-widest mt-1">Footprint</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hero Visual Showcase With Brand Shield Center -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-80 h-80 sm:w-96 sm:h-96 rounded-full glass-panel p-5 flex items-center justify-center shadow-gold">
+                            <div class="w-full h-full rounded-full bg-gradient-to-tr from-black via-zinc-900 to-brand-card border border-brand-gold/30 flex items-center justify-center relative overflow-hidden animate-[spin_25s_linear_infinite]">
+                                <div class="absolute inset-0 bg-[radial-gradient(circle,_transparent_35%,_rgba(0,0,0,0.85)_75%)]"></div>
+                                <div class="w-5/6 h-5/6 rounded-full border border-white/5"></div>
+                                <div class="w-2/3 h-2/3 rounded-full border border-white/10"></div>
+                                
+                                <div class="w-32 h-32 rounded-full bg-gradient-to-br from-brand-gold via-amber-400 to-brand-goldDark text-black flex flex-col items-center justify-center text-center font-syne shadow-2xl p-2 z-10">
+                                    <svg viewBox="0 0 100 100" class="w-10 h-10 mb-1" fill="none">
+                                        <path d="M50 8 L88 24 C88 56 68 84 50 92 C32 84 12 56 12 24 Z" stroke="#000" stroke-width="7" stroke-linejoin="round"/>
+                                        <path d="M26 62 V36 L50 56 L74 36 V62 M40 47 L50 56 L60 47" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span class="text-[9px] font-extrabold tracking-widest">MAXMONEY</span>
+                                    <span class="text-[10px] font-black tracking-widest">GRANDEUR</span>
+                                    <span class="text-[7px] tracking-tighter opacity-80 uppercase font-sans">2026</span>
+                                </div>
+                            </div>
+                            <div class="absolute -bottom-4 bg-brand-dark/95 backdrop-blur-md px-5 py-2.5 rounded-full border border-brand-gold/40 text-xs font-semibold text-brand-gold flex items-center gap-2 shadow-lg">
+                                <i class="fa-solid fa-record-vinyl text-brand-gold"></i> Emerging Nigerian Creative Hub
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT MAXMONEY GRANDEUR -->
+        <section id="about" class="py-24 bg-brand-dark/70 border-t border-brand-border">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mb-16 space-y-4">
+                    <span class="text-xs font-bold text-brand-gold tracking-[0.25em] uppercase">Enterprise Profile</span>
+                    <h2 class="text-3xl sm:text-5xl font-syne font-extrabold text-white tracking-tight">
+                        FROM A PERSONAL DREAM TO A <span class="text-gold-gradient">VISION FOR EXCELLENCE</span>
+                    </h2>
+                    <p class="text-zinc-400 text-base leading-relaxed">
+                        Maxmoney Grandeur is an emerging Nigerian entertainment and creative brand founded by recording artist, music producer, and entrepreneur Jerry Maya (Arawa Iko Jeremiah).
+                    </p>
+                </div>
+
+                <!-- Strategic Grid -->
+                <div class="grid lg:grid-cols-3 gap-8 mb-16">
+                    <div class="glass-card p-8 rounded-2xl space-y-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xl">
+                            <i class="fa-solid fa-compass"></i>
+                        </div>
+                        <h3 class="text-xl font-syne font-bold text-white">Our Vision</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            To build a respected and influential Nigerian-born entertainment and creative brand that discovers, develops, and promotes exceptional talent while creating sustainable opportunities across music, fashion, lifestyle, and culture.
+                        </p>
+                    </div>
+
+                    <div class="glass-card p-8 rounded-2xl space-y-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xl">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <h3 class="text-xl font-syne font-bold text-white">Our Mission</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            To empower emerging artists and creatives by providing a structured platform for talent development, creative expression, strategic growth, and industry opportunities that connect with audiences both locally and globally.
+                        </p>
+                    </div>
+
+                    <div class="glass-card p-8 rounded-2xl space-y-4">
+                        <div class="w-12 h-12 rounded-xl bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xl">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                        </div>
+                        <h3 class="text-xl font-syne font-bold text-white">Our Philosophy</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed">
+                            Talent alone is not always enough to build a lasting career. Creativity requires direction, development, opportunity, discipline, and the right support system to turn raw ambition into meaningful achievement.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 5 Pillars of Enterprise -->
+                <div class="pt-12 border-t border-white/5">
+                    <h3 class="text-xs font-bold text-brand-gold tracking-[0.2em] uppercase mb-8">Strategic Areas of Focus</h3>
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                        <div class="p-5 rounded-xl bg-black/40 border border-white/5 hover:border-brand-gold/40 transition-colors">
+                            <span class="text-brand-gold font-mono text-xs font-bold">01</span>
+                            <h4 class="font-syne font-bold text-base text-white mt-2">Music & Record Label</h4>
+                            <p class="text-xs text-zinc-400 mt-2 leading-relaxed">Discovering artists, building sonic catalogues, and releasing original master tracks.</p>
+                        </div>
+                        <div class="p-5 rounded-xl bg-black/40 border border-white/5 hover:border-brand-gold/40 transition-colors">
+                            <span class="text-brand-gold font-mono text-xs font-bold">02</span>
+                            <h4 class="font-syne font-bold text-base text-white mt-2">Artist Development</h4>
+                            <p class="text-xs text-zinc-400 mt-2 leading-relaxed">Mentoring talents to navigate music business structures and maintain creative command.</p>
+                        </div>
+                        <div class="p-5 rounded-xl bg-black/40 border border-white/5 hover:border-brand-gold/40 transition-colors">
+                            <span class="text-brand-gold font-mono text-xs font-bold">03</span>
+                            <h4 class="font-syne font-bold text-base text-white mt-2">Production & Collaboration</h4>
+                            <p class="text-xs text-zinc-400 mt-2 leading-relaxed">State-of-the-art engineering, distinctive songwriting, and multi-genre mixing.</p>
+                        </div>
+                        <div class="p-5 rounded-xl bg-black/40 border border-white/5 hover:border-brand-gold/40 transition-colors">
+                            <span class="text-brand-gold font-mono text-xs font-bold">04</span>
+                            <h4 class="font-syne font-bold text-base text-white mt-2">Fashion & Lifestyle</h4>
+                            <p class="text-xs text-zinc-400 mt-2 leading-relaxed">Bridging musical identity with urban streetwear capsules and cultural influence.</p>
+                        </div>
+                        <div class="p-5 rounded-xl bg-black/40 border border-white/5 hover:border-brand-gold/40 transition-colors">
+                            <span class="text-brand-gold font-mono text-xs font-bold">05</span>
+                            <h4 class="font-syne font-bold text-base text-white mt-2">Culture & Content</h4>
+                            <p class="text-xs text-zinc-400 mt-2 leading-relaxed">Documentaries, visual storytelling, and digital content celebrating African arts.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. FOUNDER: JERRY MAYA -->
+        <section id="founder" class="py-24 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+                    
+                    <!-- Portrait Column Using Official Image -->
+                    <div class="lg:col-span-5 sticky top-28">
+                        <div class="relative group rounded-3xl overflow-hidden glass-card p-3 border border-brand-gold/30 shadow-2xl">
+                            <img src="1000131865.jpg" onerror="this.onerror=null; this.src='jerry-maya.png';" alt="Jerry Maya - Founder of Maxmoney Grandeur" class="w-full aspect-[3/4] object-cover object-center rounded-2xl filter contrast-110 group-hover:scale-[1.02] transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"></div>
+                            
+                            <div class="absolute bottom-6 left-6 right-6 space-y-1">
+                                <span class="text-[10px] tracking-[0.25em] uppercase font-bold text-brand-gold bg-black/70 px-3 py-1 rounded-full border border-brand-gold/30">
+                                    Founder & Visionary
+                                </span>
+                                <h3 class="text-2xl sm:text-3xl font-syne font-extrabold text-white pt-2">Jerry Maya</h3>
+                                <p class="text-xs text-zinc-400 font-mono">Arawa Iko Jeremiah</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 p-6 rounded-2xl glass-card space-y-2 border border-white/5">
+                            <p class="text-xs text-brand-gold font-semibold uppercase tracking-wider">Founding Core Ethos</p>
+                            <p class="text-xs text-zinc-300 italic">"The vision was not simply to create a platform for my own music, but to build an organization providing emerging talent with the structures needed to thrive."</p>
+                        </div>
+                    </div>
+
+                    <!-- Story & Timeline Narrative Column -->
+                    <div class="lg:col-span-7 space-y-8">
+                        <div>
+                            <span class="text-xs font-bold text-brand-gold tracking-[0.2em] uppercase">Executive Leadership</span>
+                            <h2 class="text-3xl sm:text-4xl font-syne font-extrabold text-white mt-1">
+                                THE JOURNEY BEHIND <span class="text-gold-gradient">THE VISION</span>
+                            </h2>
+                        </div>
+
+                        <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">
+                            Jerry Maya is a Nigerian recording artist, music producer, and entrepreneur whose entrance into entertainment was shaped by a desire for creative independence and understanding the business behind the music.
+                        </p>
+
+                        <!-- Timeline Milestones -->
+                        <div class="space-y-6 pt-4 border-t border-white/10">
+                            
+                            <!-- 2012 -->
+                            <div class="flex gap-4 sm:gap-6">
+                                <div class="flex flex-col items-center">
+                                    <span class="w-10 h-10 rounded-full bg-brand-gold/10 border border-brand-gold/40 text-brand-gold font-syne font-bold text-xs flex items-center justify-center shrink-0">12</span>
+                                    <div class="w-px h-full bg-brand-gold/20 my-2"></div>
+                                </div>
+                                <div class="space-y-2 pb-6">
+                                    <h4 class="text-lg font-syne font-bold text-white">The Benin City Inspiration (2012)</h4>
+                                    <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                                        Recording his first song, <em>“I Don’t Do It for the Money”</em> at Eagles Record studio in Benin City, Jerry Maya experienced firsthand the challenges young artists face with production quality. Instead of letting disappointment stall him, he used it to learn music engineering and built his first bedroom studio.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- The Maxmoney Concept -->
+                            <div class="flex gap-4 sm:gap-6">
+                                <div class="flex flex-col items-center">
+                                    <span class="w-10 h-10 rounded-full bg-brand-gold/10 border border-brand-gold/40 text-brand-gold font-syne font-bold text-xs flex items-center justify-center shrink-0">Concept</span>
+                                    <div class="w-px h-full bg-brand-gold/20 my-2"></div>
+                                </div>
+                                <div class="space-y-2 pb-6">
+                                    <h4 class="text-lg font-syne font-bold text-white">The Genesis of "Maxmoney"</h4>
+                                    <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                                        Studying powerhouse international labels like Cash Money, Young Money, and Interscope, he conceptualized "Maxmoney" (Maximum Money)—symbolizing maximum potential, commercial sustainability, and creative empowerment for upcoming talents.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- 2014 -->
+                            <div class="flex gap-4 sm:gap-6">
+                                <div class="flex flex-col items-center">
+                                    <span class="w-10 h-10 rounded-full bg-brand-gold/10 border border-brand-gold/40 text-brand-gold font-syne font-bold text-xs flex items-center justify-center shrink-0">14</span>
+                                    <div class="w-px h-full bg-brand-gold/20 my-2"></div>
+                                </div>
+                                <div class="space-y-2 pb-6">
+                                    <h4 class="text-lg font-syne font-bold text-white">The Lagos Chapter (2014)</h4>
+                                    <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                                        Relocating to Lagos, Nigeria's entertainment capital, Jerry Maya deepened his network, fine-tuning his songwriting and production while developing the business architecture needed for a label.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- 2026 -->
+                            <div class="flex gap-4 sm:gap-6">
+                                <div class="flex flex-col items-center">
+                                    <span class="w-10 h-10 rounded-full bg-brand-gold text-black font-syne font-extrabold text-xs flex items-center justify-center shrink-0 shadow-gold">26</span>
+                                </div>
+                                <div class="space-y-2">
+                                    <h4 class="text-lg font-syne font-bold text-brand-gold">The Formal Establishment of Maxmoney Grandeur (2026)</h4>
+                                    <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                                        Fourteen years after the initial spark, Jerry Maya completed formal legal and corporate incorporation. <em>Grandeur</em> was appended to signify scale, longevity, refined elegance, and an expansive global standard.
+                                    </p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. ARTISTS (Roster) -->
+        <section id="artists" class="py-24 bg-brand-dark/70 border-t border-brand-border">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                    <div>
+                        <span class="text-xs font-bold text-brand-gold tracking-[0.2em] uppercase">Label Roster</span>
+                        <h2 class="text-3xl sm:text-5xl font-syne font-extrabold text-white mt-1">
+                            FEATURED <span class="text-gold-gradient">ARTISTS</span>
+                        </h2>
+                    </div>
+                    <p class="text-zinc-400 text-sm max-w-md">
+                        Spotlighting flagship talent and the vanguard of African lyricism, sound engineering, and genre-bending delivery.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Flagship Artist: Jerry Maya -->
+                    <div class="glass-card rounded-3xl overflow-hidden border border-brand-gold/40 group transition-all duration-500 hover:shadow-gold">
+                        <div class="relative aspect-[4/5] overflow-hidden">
+                            <img src="1000131865.jpg" onerror="this.onerror=null; this.src='jerry-maya.png';" alt="Jerry Maya Recording Artist" class="w-full h-full object-cover object-center filter contrast-110 group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                            
+                            <div class="absolute top-4 right-4 bg-brand-gold text-black font-extrabold text-[10px] tracking-widest uppercase px-3 py-1 rounded-full">
+                                Flagship Artist
+                            </div>
+
+                            <div class="absolute bottom-6 left-6 right-6">
+                                <span class="text-[11px] font-semibold text-brand-gold uppercase tracking-wider">Afro-Fusion • Hip-Hop • Producer</span>
+                                <h3 class="text-3xl font-syne font-extrabold text-white mt-1">Jerry Maya</h3>
+                            </div>
+                        </div>
+
+                        <div class="p-6 space-y-4">
+                            <p class="text-xs text-zinc-400 leading-relaxed">
+                                Founder, producer, and lyricist delivering hard-hitting narratives, soulful melodic expressions, and cross-continental anthems like <em>LOVEEE</em> and <em>BOADERD</em>.
+                            </p>
+                            <div class="flex items-center justify-between pt-2 border-t border-white/5">
+                                <a href="#releases" class="text-xs font-bold text-brand-gold hover:text-white transition-colors flex items-center gap-2">
+                                    Stream Tracks <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                                </a>
+                                <span class="text-[10px] text-zinc-500 uppercase tracking-widest">Signed 2026</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Upcoming Spotlight Slot (Talent Incubator) -->
+                    <div class="glass-card rounded-3xl p-8 border border-white/5 flex flex-col justify-between relative overflow-hidden group hover:border-brand-gold/30 transition-all">
+                        <div class="space-y-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xl">
+                                <i class="fa-solid fa-microphone-lines"></i>
+                            </div>
+                            <span class="text-[10px] font-bold text-brand-gold tracking-widest uppercase">Next Generation</span>
+                            <h3 class="text-2xl font-syne font-bold text-white">Grandeur A&R Roster Expansion</h3>
+                            <p class="text-xs text-zinc-400 leading-relaxed">
+                                Our development pipeline is currently scouting emerging Nigerian talents across Afrobeats, Street-Hop, R&B, and Trap. Be part of the inaugural signing cohort.
+                            </p>
+                        </div>
+
+                        <div class="pt-6">
+                            <a href="#talent" class="inline-flex items-center gap-2 text-xs font-bold text-brand-gold hover:underline">
+                                Apply for Talent Representation <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Production & Sound Suite Slot -->
+                    <div class="glass-card rounded-3xl p-8 border border-white/5 flex flex-col justify-between relative overflow-hidden group hover:border-brand-gold/30 transition-all">
+                        <div class="space-y-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xl">
+                                <i class="fa-solid fa-sliders"></i>
+                            </div>
+                            <span class="text-[10px] font-bold text-brand-gold tracking-widest uppercase">Sonic Architecture</span>
+                            <h3 class="text-2xl font-syne font-bold text-white">In-House Music Production</h3>
+                            <p class="text-xs text-zinc-400 leading-relaxed">
+                                Supervised directly by Jerry Maya, our production house designs soundbeds, sonic branding, and mixing suites for international distribution.
+                            </p>
+                        </div>
+
+                        <div class="pt-6">
+                            <a href="#partnerships" class="inline-flex items-center gap-2 text-xs font-bold text-brand-gold hover:underline">
+                                Book Production Sessions <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. MUSIC RELEASES (Catalog & Native HTML5 Streaming Player) -->
+        <section id="releases" class="py-24 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                    <span class="text-xs font-bold text-brand-gold tracking-[0.25em] uppercase">Official Audio Catalog</span>
+                    <h2 class="text-3xl sm:text-5xl font-syne font-extrabold text-white">
+                        STREAM OFFICIAL <span class="text-gold-gradient">RELEASES</span>
+                    </h2>
+                    <p class="text-zinc-400 text-sm sm:text-base">
+                        Direct high-fidelity master audio streaming by Jerry Maya under Maxmoney Grandeur.
+                    </p>
+                </div>
+
+                <!-- Custom Streaming Audio Player Component -->
+                <div class="glass-card rounded-3xl p-6 sm:p-10 max-w-5xl mx-auto border border-brand-gold/30 shadow-2xl relative overflow-hidden">
+                    <div class="grid md:grid-cols-12 gap-8 items-center">
+                        
+                        <!-- Artwork Thumbnail Featuring Jerry Maya -->
+                        <div class="md:col-span-5 relative group">
+                            <img id="activeTrackCover" src="1000131865.jpg" onerror="this.onerror=null; this.src='jerry-maya.png';" alt="Jerry Maya Album Cover" class="w-full aspect-square object-cover object-center rounded-2xl border border-white/10 shadow-2xl filter contrast-110">
+                            <div class="absolute top-3 left-3 bg-black/80 backdrop-blur-md px-3 py-1 rounded-full text-[9px] font-bold text-brand-gold tracking-widest uppercase border border-brand-gold/30">
+                                Official Master
+                            </div>
+                        </div>
+
+                        <!-- Track Data & Controls -->
+                        <div class="md:col-span-7 space-y-6">
+                            <div>
+                                <div class="flex items-center gap-3 mb-2">
+                                    <span class="text-[11px] text-brand-gold font-bold tracking-widest uppercase">Now Streaming</span>
+                                    <!-- Animated Waveform Equalizer -->
+                                    <div id="eqBars" class="flex items-end gap-1 h-3.5 paused">
+                                        <span class="eq-bar w-1 bg-brand-gold rounded-full"></span>
+                                        <span class="eq-bar w-1 bg-brand-gold rounded-full"></span>
+                                        <span class="eq-bar w-1 bg-brand-gold rounded-full"></span>
+                                        <span class="eq-bar w-1 bg-brand-gold rounded-full"></span>
+                                        <span class="eq-bar w-1 bg-brand-gold rounded-full"></span>
+                                    </div>
+                                </div>
+                                <h3 id="activeTrackTitle" class="text-2xl sm:text-4xl font-syne font-extrabold text-white">LOVEEE</h3>
+                                <p id="activeTrackArtist" class="text-base text-brand-gold font-semibold mt-1">Jerry Maya</p>
+                            </div>
+
+                            <!-- Meta Info Badge -->
+                            <div class="p-3.5 rounded-xl bg-black/50 border border-white/5 text-xs text-zinc-400 flex flex-wrap gap-y-1 gap-x-6 font-mono">
+                                <div>Label: <span class="text-white">Maxmoney Grandeur</span></div>
+                                <div>Artist: <span class="text-white">Jerry Maya</span></div>
+                                <div>Year: <span class="text-white">2026</span></div>
+                            </div>
+
+                            <!-- Native HTML5 Audio Element -->
+                            <audio id="mainAudioElement" preload="metadata"></audio>
+
+                            <!-- Scrubber Bar -->
+                            <div class="space-y-2">
+                                <input type="range" id="audioScrubber" value="0" min="0" max="100" class="w-full h-1.5 bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-brand-gold">
+                                <div class="flex justify-between text-xs text-zinc-500 font-mono">
+                                    <span id="playerCurrentTime">0:00</span>
+                                    <span id="playerTotalDuration">--:--</span>
+                                </div>
+                            </div>
+
+                            <!-- Controls -->
+                            <div class="flex items-center justify-between gap-4 pt-2">
+                                <div class="flex items-center gap-4">
+                                    <button id="btnPrevTrack" aria-label="Previous Track" class="text-zinc-400 hover:text-brand-gold text-xl transition-colors">
+                                        <i class="fa-solid fa-backward-step"></i>
+                                    </button>
+                                    <button id="btnPlayPause" aria-label="Play/Pause" class="w-14 h-14 rounded-full bg-brand-gold text-black flex items-center justify-center text-xl shadow-gold hover:scale-105 transition-all">
+                                        <i id="playIcon" class="fa-solid fa-play ml-0.5"></i>
+                                    </button>
+                                    <button id="btnNextTrack" aria-label="Next Track" class="text-zinc-400 hover:text-brand-gold text-xl transition-colors">
+                                        <i class="fa-solid fa-forward-step"></i>
+                                    </button>
+                                </div>
+
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-volume-high text-zinc-500 text-xs"></i>
+                                    <input type="range" id="volumeSlider" min="0" max="1" step="0.05" value="0.85" class="w-20 sm:w-28 h-1 bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-brand-gold">
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Interactive Playlist Selector -->
+                    <div class="mt-10 pt-6 border-t border-white/10">
+                        <h4 class="text-xs font-bold text-zinc-400 uppercase tracking-widest mb-4">Official Release Playlist</h4>
+                        <div id="playlistList" class="space-y-2.5">
+                            <!-- Populated dynamically via script.js -->
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. MEDIA AND VIDEOS -->
+        <section id="media" class="py-24 bg-brand-dark/70 border-t border-brand-border">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                    <div>
+                        <span class="text-xs font-bold text-brand-gold tracking-[0.2em] uppercase">Visual Production</span>
+                        <h2 class="text-3xl sm:text-5xl font-syne font-extrabold text-white mt-1">
+                            MEDIA & <span class="text-gold-gradient">VIDEOS</span>
+                        </h2>
+                    </div>
+                    <p class="text-zinc-400 text-sm max-w-md">
+                        Cinematic visual storytelling, live Lagos studio recording sessions, and master music videos produced under Maxmoney Grandeur Media.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <div class="glass-card rounded-2xl overflow-hidden group cursor-pointer">
+                        <div class="relative aspect-video overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80" alt="Video thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                                <div class="w-12 h-12 rounded-full bg-brand-gold text-black flex items-center justify-center text-sm shadow-gold group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-play ml-0.5"></i>
+                                </div>
+                            </div>
+                            <span class="absolute bottom-3 right-3 bg-black/80 text-[10px] font-mono px-2 py-0.5 rounded text-white">Official Video</span>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-syne font-bold text-white group-hover:text-brand-gold transition-colors">LOVEEE (Official Video)</h3>
+                            <p class="text-xs text-zinc-400 mt-1">Jerry Maya • Directed by Grandeur Media</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl overflow-hidden group cursor-pointer">
+                        <div class="relative aspect-video overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=80" alt="Studio documentary" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                                <div class="w-12 h-12 rounded-full bg-brand-gold text-black flex items-center justify-center text-sm shadow-gold group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-play ml-0.5"></i>
+                                </div>
+                            </div>
+                            <span class="absolute bottom-3 right-3 bg-black/80 text-[10px] font-mono px-2 py-0.5 rounded text-white">Documentary</span>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-syne font-bold text-white group-hover:text-brand-gold transition-colors">From Benin City to Lagos (2012–2026)</h3>
+                            <p class="text-xs text-zinc-400 mt-1">The Jerry Maya Story • Studio Sessions</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl overflow-hidden group cursor-pointer">
+                        <div class="relative aspect-video overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="Live Session" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                                <div class="w-12 h-12 rounded-full bg-brand-gold text-black flex items-center justify-center text-sm shadow-gold group-hover:scale-110 transition-transform">
+                                    <i class="fa-solid fa-play ml-0.5"></i>
+                                </div>
+                            </div>
+                            <span class="absolute bottom-3 right-3 bg-black/80 text-[10px] font-mono px-2 py-0.5 rounded text-white">Live Session</span>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-syne font-bold text-white group-hover:text-brand-gold transition-colors">BOADERD (Live Studio Recording)</h3>
+                            <p class="text-xs text-zinc-400 mt-1">Jerry Maya • Grandeur Soundstage Lagos</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. LIFESTYLE AND MERCHANDISE (Contemporary Nigerian Culture) -->
+        <section id="merch" class="py-24 relative">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                    <div>
+                        <span class="text-xs font-bold text-brand-gold tracking-[0.2em] uppercase">Culture & Fashion</span>
+                        <h2 class="text-3xl sm:text-5xl font-syne font-extrabold text-white mt-1">
+                            LIFESTYLE & <span class="text-gold-gradient">MERCHANDISE</span>
+                        </h2>
+                    </div>
+                    <p class="text-zinc-400 text-sm max-w-md">
+                        Official capsule releases bridging the ambition of urban Nigerian music with contemporary African luxury streetwear.
+                    </p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <div class="glass-card rounded-2xl overflow-hidden p-4 group border border-white/5 hover:border-brand-gold/40 transition-all">
+                        <div class="relative aspect-square rounded-xl overflow-hidden bg-black/40 mb-4">
+                            <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=600&q=80" alt="Lagos Luxury Streetwear Hoodie" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-brand-gold text-black text-[9px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">Capsule 01</span>
+                        </div>
+                        <h3 class="font-syne font-bold text-white text-base">Grandeur Shield Heavyweight Hoodie</h3>
+                        <p class="text-xs text-zinc-400 mt-1">450 GSM Organic Cotton with 3D Gold Embroidered Crest</p>
+                        <div class="flex items-center justify-between mt-4 pt-3 border-t border-white/5">
+                            <span class="text-sm font-mono font-bold text-brand-gold">₦110,000 / $95.00</span>
+                            <span class="text-[10px] text-zinc-500 uppercase tracking-widest">Limited Release</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl overflow-hidden p-4 group border border-white/5 hover:border-brand-gold/40 transition-all">
+                        <div class="relative aspect-square rounded-xl overflow-hidden bg-black/40 mb-4">
+                            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=600&q=80" alt="Grandeur Snapback" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-brand-gold text-black text-[9px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">Capsule 01</span>
+                        </div>
+                        <h3 class="font-syne font-bold text-white text-base">Maxmoney Grandeur Structured Cap</h3>
+                        <p class="text-xs text-zinc-400 mt-1">Matte Black Fabric with Metallic Gold Stitched Emblem</p>
+                        <div class="flex items-center justify-between mt-4 pt-3 border-t border-white/5">
+                            <span class="text-sm font-mono font-bold text-brand-gold">₦50,000 / $45.00</span>
+                            <span class="text-[10px] text-zinc-500 uppercase tracking-widest">In Stock</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl overflow-hidden p-4 group border border-white/5 hover:border-brand-gold/40 transition-all">
+                        <div class="relative aspect-square rounded-xl overflow-hidden bg-black/40 mb-4">
+                            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=600&q=80" alt="Modern Nigerian Streetwear Tee" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-brand-gold text-black text-[9px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">Capsule 01</span>
+                        </div>
+                        <h3 class="font-syne font-bold text-white text-base">"Building Talent" Lagos Exhibition Tee</h3>
+                        <p class="text-xs text-zinc-400 mt-1">280 GSM Boxy Streetwear Cut with 2012–2026 Archival Typography</p>
+                        <div class="flex items-center justify-between mt-4 pt-3 border-t border-white/5">
+                            <span class="text-sm font-mono font-bold text-brand-gold">₦65,000 / $55.00</span>
+                            <span class="text-[10px] text-zinc-500 uppercase tracking-widest">Pre-Order</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. TALENT SUBMISSIONS & BOOKINGS -->
+        <section id="talent" class="py-24 bg-brand-dark/70 border-t border-brand-border">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="glass-card rounded-3xl p-8 sm:p-12 border border-brand-gold/30 shadow-2xl">
+                    <div class="text-center space-y-3 mb-10">
+                        <span class="text-xs font-bold text-brand-gold tracking-[0.25em] uppercase">A&R Scouting & Bookings</span>
+                        <h2 class="text-3xl sm:text-4xl font-syne font-extrabold text-white">
+                            TALENT SUBMISSIONS & <span class="text-gold-gradient">BOOKINGS</span>
+                        </h2>
+                        <p class="text-zinc-400 text-sm max-w-xl mx-auto">
+                            Submit your master demo directly to Jerry Maya and the A&R team, or book our roster of artists, producers, and directors for performances.
+                        </p>
+                    </div>
+
+                    <form id="talentForm" class="space-y-6">
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Stage Name / Full Name</label>
+                                <input type="text" required placeholder="e.g. Jerry Maya" class="form-input">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Contact Email</label>
+                                <input type="email" required placeholder="name@domain.com" class="form-input">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Request Type</label>
+                                <select class="form-input text-zinc-300">
+                                    <option value="demo">Demo Submission (A&R Review)</option>
+                                    <option value="booking">Artist Performance / Booking Request</option>
+                                    <option value="production">Music Production Session with Jerry Maya</option>
+                                    <option value="songwriting">Songwriting Collaboration</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Primary Music / Demo Link</label>
+                                <input type="url" required placeholder="SoundCloud, Audiomack, Drive, YouTube" class="form-input">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Artist Bio / Proposal Summary</label>
+                            <textarea rows="4" required placeholder="Tell us about your musical journey, your sound, and your vision..." class="form-input resize-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-full bg-gradient-to-r from-brand-gold via-brand-goldLight to-brand-goldDark text-black font-syne font-bold text-xs tracking-widest uppercase hover:shadow-gold transition-all duration-300 hover:-translate-y-0.5">
+                            Submit Request to A&R
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 9. PARTNERSHIPS AND BUSINESS ENQUIRIES -->
+        <section id="partnerships" class="py-24 relative border-t border-brand-border">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="grid lg:grid-cols-12 gap-12 items-center">
+                    
+                    <div class="lg:col-span-6 space-y-6">
+                        <span class="text-xs font-bold text-brand-gold tracking-[0.2em] uppercase">Corporate Ventures</span>
+                        <h2 class="text-3xl sm:text-5xl font-syne font-extrabold text-white">
+                            PARTNERSHIPS & <span class="text-gold-gradient">BUSINESS ENQUIRIES</span>
+                        </h2>
+                        <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
+                            Maxmoney Grandeur partners with global streaming platforms, live concert organizers, fashion brands, and corporate sponsors to build entertainment ecosystems across Africa and beyond.
+                        </p>
+
+                        <div class="space-y-4 pt-2">
+                            <div class="flex items-start gap-4">
+                                <div class="w-8 h-8 rounded-lg bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xs shrink-0 mt-1">
+                                    <i class="fa-solid fa-handshake"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-syne font-bold text-white text-sm">Brand Endorsements & Activations</h4>
+                                    <p class="text-xs text-zinc-400">Co-branded campaigns, youth culture positioning, and event sponsorships.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-8 h-8 rounded-lg bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold text-xs shrink-0 mt-1">
+                                    <i class="fa-solid fa-compact-disc"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-syne font-bold text-white text-sm">Catalogue Sync & Licensing</h4>
+                                    <p class="text-xs text-zinc-400">Sync placements for film, TV, streaming series, video games, and advertisements.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6">
+                        <div class="glass-card p-8 sm:p-10 rounded-3xl border border-white/5 space-y-4">
+                            <h3 class="text-xl font-syne font-bold text-white">Direct Executive Inquiry</h3>
+                            <p class="text-xs text-zinc-400">Reach the executive office of Maxmoney Grandeur for joint ventures and institutional discussions.</p>
+                            
+                            <form id="businessForm" class="space-y-4 pt-2">
+                                <input type="text" required placeholder="Company / Organization Name" class="form-input">
+                                <input type="email" required placeholder="Corporate Email" class="form-input">
+                                <select class="form-input text-zinc-300">
+                                    <option>Brand Sponsorship</option>
+                                    <option>Distribution Partnership</option>
+                                    <option>Media & Broadcast Rights</option>
+                                    <option>Investor Relations</option>
+                                </select>
+                                <textarea rows="3" required placeholder="Outline scope of partnership..." class="form-input resize-none"></textarea>
+                                <button type="submit" class="w-full py-3.5 rounded-full bg-brand-card border border-brand-gold/60 text-white font-bold text-xs uppercase tracking-widest hover:bg-brand-gold hover:text-black transition-all">
+                                    Send Corporate Proposal
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. CONTRACTS & LEGAL PORTAL -->
+        <section id="contracts" class="py-24 bg-brand-dark/70 border-t border-brand-border">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                    <span class="text-xs font-bold text-brand-gold tracking-[0.25em] uppercase">Corporate Governance</span>
+                    <h2 class="text-3xl sm:text-5xl font-syne font-extrabold text-white">
+                        CONTRACTS & <span class="text-gold-gradient">LEGAL HUB</span>
+                    </h2>
+                    <p class="text-zinc-400 text-sm sm:text-base">
+                        Transparent artist agreements, intellectual property management, and publishing integrity.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    
+                    <div class="glass-card p-8 rounded-2xl space-y-4">
+                        <div class="w-10 h-10 rounded-lg bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold">
+                            <i class="fa-solid fa-file-contract"></i>
+                        </div>
+                        <h3 class="text-lg font-syne font-bold text-white">Recording Agreements</h3>
+                        <p class="text-xs text-zinc-400 leading-relaxed">
+                            Artist-first agreements structured to provide creative freedom, transparent royalty tracking, and long-term career support.
+                        </p>
+                        <span class="inline-block text-[10px] font-mono text-brand-gold uppercase tracking-wider">Formal Legal Standards • Nigeria & Global</span>
+                    </div>
+
+                    <div class="glass-card p-8 rounded-2xl space-y-4">
+                        <div class="w-10 h-10 rounded-lg bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold">
+                            <i class="fa-solid fa-stamp"></i>
+                        </div>
+                        <h3 class="text-lg font-syne font-bold text-white">Publishing & Sync Licensing</h3>
+                        <p class="text-xs text-zinc-400 leading-relaxed">
+                            Comprehensive royalty administration, split-sheet documentation, and sync representation for songwriters and beatmakers.
+                        </p>
+                        <span class="inline-block text-[10px] font-mono text-brand-gold uppercase tracking-wider">Master & Mechanical Rights</span>
+                    </div>
+
+                    <div class="glass-card p-8 rounded-2xl space-y-4">
+                        <div class="w-10 h-10 rounded-lg bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center text-brand-gold">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="text-lg font-syne font-bold text-white">NDA & Intellectual Property</h3>
+                        <p class="text-xs text-zinc-400 leading-relaxed">
+                            Strict protection protocols for unreleased demo masters, production stems, and visual storyboards.
+                        </p>
+                        <span class="inline-block text-[10px] font-mono text-brand-gold uppercase tracking-wider">Proprietary Assets Protected</span>
+                    </div>
+
+                </div>
+
+                <div class="mt-12 p-6 rounded-2xl bg-black/40 border border-white/5 text-center text-xs text-zinc-500 max-w-3xl mx-auto">
+                    Maxmoney Grandeur operates as a legally registered entertainment company under the Companies and Allied Matters Act, Lagos, Nigeria. All demo submissions are evaluated in strict compliance with standard copyright ethics.
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Master Footer & Social Media Network -->
+    <footer id="contact" class="bg-black border-t border-brand-border py-16 text-zinc-400 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start justify-between">
+                
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-black border border-brand-gold/40 flex items-center justify-center p-1 shadow-gold">
+                            <svg viewBox="0 0 100 100" class="w-full h-full" fill="none">
+                                <path d="M50 8 L88 24 C88 56 68 84 50 92 C32 84 12 56 12 24 Z" stroke="#D4AF37" stroke-width="6"/>
+                                <path d="M26 62 V36 L50 56 L74 36 V62 M40 47 L50 56 L60 47" stroke="#D4AF37" stroke-width="5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="font-syne font-extrabold text-xl tracking-widest text-white">
+                            MAXMONEY <span class="text-brand-gold">GRANDEUR</span>
+                        </span>
+                    </div>
+                    <p class="text-xs text-zinc-400 max-w-sm leading-relaxed">
+                        MAXMONEY GRANDEUR — Building Talent. Inspiring Creativity. Shaping Culture. A creative Nigerian enterprise conceived in 2012, formally pursued in 2026.
+                    </p>
+                    <p class="text-[11px] text-zinc-500 font-mono">
+                        Founder: Jeremiah Iko Arawa (“Jerry Maya”)
+                    </p>
+                </div>
+
+                <div class="md:col-span-3 space-y-3">
+                    <p class="font-syne font-bold text-white uppercase tracking-wider text-xs">Direct Email Channels</p>
+                    <ul class="space-y-2 text-zinc-400 text-[11px]">
+                        <li>General: <a href="mailto:info@maxmoneygrandeur.com" class="hover:text-brand-gold">info@maxmoneygrandeur.com</a></li>
+                        <li>A&R / Demos: <a href="mailto:ar@maxmoneygrandeur.com" class="hover:text-brand-gold">ar@maxmoneygrandeur.com</a></li>
+                        <li>Executive / Founder: <a href="mailto:management@maxmoneygrandeur.com" class="hover:text-brand-gold">management@maxmoneygrandeur.com</a></li>
+                    </ul>
+                </div>
+
+                <!-- Verified Social Media Handles -->
+                <div class="md:col-span-4 space-y-3">
+                    <p class="font-syne font-bold text-white uppercase tracking-wider text-xs">Connect Across All Channels</p>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon-btn">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok" class="social-icon-btn">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube" class="social-icon-btn">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="https://x.com" target="_blank" rel="noopener" aria-label="X (Twitter)" class="social-icon-btn">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon-btn">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon-btn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-zinc-500">
+                <p>© 2026 MAXMONEY GRANDEUR. All rights reserved. Lagos, Nigeria.</p>
+                <div class="flex gap-6">
+                    <a href="#contracts" class="hover:text-zinc-300">Privacy Policy</a>
+                    <a href="#contracts" class="hover:text-zinc-300">Terms of Representation</a>
+                    <a href="#contracts" class="hover:text-zinc-300">Legal Disclaimers</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Master Application Script -->
+    <script src="script.js"></script>
+</body>
+</html>
